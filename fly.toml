@@ -1,8 +1,12 @@
+# fly.toml app configuration file generated for oakpress on 2026-12-16T16:16:27Z
+#
+# See https://docs.fly.io/reference/configuration for information about how to use this file.
+#
+
 app = 'oakpress'
 primary_region = 'iad'
 
 [build]
-
 [http_service]
   internal_port = 80
   force_https = true
